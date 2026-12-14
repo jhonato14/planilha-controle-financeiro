@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Planilha de Controle Financeiro Pessoal — Descubra pra onde seu dinheiro vai</title>
+<meta name="description" content="Seu salário some antes do fim do mês? A planilha pronta organiza entradas, gastos e contas, calcula o saldo e mostra gráficos. De R$ 47 por R$ 27, pagamento único.">
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1151458871112512');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1151458871112512&ev=PageView&noscript=1" alt=""></noscript>
+<!-- End Meta Pixel -->
+<style>
+:root{
+  --verde-900:#052e2a; --verde-800:#07332f; --verde-700:#0a4a42; --verde:#0e7c6b; --menta:#17b890;
+  --dourado:#e8b84b; --dourado-2:#f5d078; --creme:#f7f4ec; --papel:#fffdf7; --texto:#17302c; --suave:#5a6f6a;
+  --linha:#e3ddd0; --sombra:0 18px 45px rgba(5,46,42,.18); --raio:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--texto);background:var(--creme);line-height:1.55;-webkit-font-smoothing:antialiased;padding-bottom:86px}
+img,video{max-width:100%;display:block}
+.wrap{max-width:680px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em}
+h2{font-size:clamp(26px,6vw,34px);margin-bottom:12px}
+.sub{color:var(--suave);font-size:17px}
+section{padding:52px 0}
+.eyebrow{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--verde);background:#e2f2ec;border:1px solid #bfe3d6;padding:6px 12px;border-radius:999px;margin-bottom:14px}
+.btn{display:block;text-align:center;background:linear-gradient(180deg,var(--dourado-2),var(--dourado));color:#3a2a05;font-weight:900;font-size:19px;text-decoration:none;padding:18px 22px;border-radius:14px;box-shadow:0 10px 24px rgba(232,184,75,.45),inset 0 1px 0 rgba(255,255,255,.6);transition:transform .15s ease,box-shadow .15s ease}
+.btn:active{transform:scale(.98)}
+.btn small{display:block;font-size:13px;font-weight:700;opacity:.75;margin-top:2px}
+.micro{text-align:center;font-size:13px;color:var(--suave);margin-top:10px}
+/* topo */
+.hero{background:radial-gradient(120% 90% at 50% 0%,#0d5a4f 0%,var(--verde-800) 55%,var(--verde-900) 100%);color:#f2f7f4;padding:44px 0 56px;text-align:center;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:34px;background:var(--creme);border-radius:50% 50% 0 0/100% 100% 0 0}
+.hero .tag{display:inline-block;border:1px solid rgba(245,208,120,.55);color:var(--dourado-2);font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:7px 14px;border-radius:999px;margin-bottom:20px}
+.hero h1{font-size:clamp(31px,8.2vw,46px);font-weight:900;max-width:600px;margin:0 auto 16px}
+.hero h1 .destaque{color:var(--dourado-2)}
+.hero p.lead{font-size:18px;color:#cfe4dc;max-width:520px;margin:0 auto 26px}
+.video-box{max-width:330px;margin:0 auto 28px;border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.18);background:#000}
+.video-box video{width:100%;aspect-ratio:9/16;object-fit:cover}
+.hero .btn{max-width:430px;margin:0 auto}
+.hero .micro{color:#a9c6bc}
+.preco-linha{margin:18px auto 0;font-size:16px;color:#cfe4dc}
+.preco-linha s{opacity:.65}
+.preco-linha strong{color:#fff;font-size:21px}
+/* dor */
+.dor .cartao{background:var(--papel);border:1px solid var(--linha);border-radius:var(--raio);padding:24px;box-shadow:0 8px 24px rgba(5,46,42,.06)}
+.dor ul{list-style:none;margin-top:14px;display:grid;gap:12px}
+.dor li{padding-left:34px;position:relative;font-size:16.5px}
+.dor li::before{content:"✕";position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:#fbe9e7;color:#b3402f;font-size:13px;font-weight:900;display:flex;align-items:center;justify-content:center}
+.dor .virada{margin-top:20px;font-size:17.5px;font-weight:700;color:var(--verde-800)}
+/* benefícios */
+.beneficios{background:linear-gradient(180deg,#eef6f1,var(--creme))}
+.lista-beneficios{display:grid;gap:14px;margin-top:24px}
+.beneficio{background:var(--papel);border:1px solid var(--linha);border-radius:var(--raio);padding:20px 20px 20px 66px;position:relative;box-shadow:0 8px 24px rgba(5,46,42,.05)}
+.beneficio .icone{position:absolute;left:18px;top:18px;width:36px;height:36px;border-radius:11px;background:linear-gradient(180deg,var(--menta),var(--verde));color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:17px}
+.beneficio h3{font-size:18px;margin-bottom:4px}
+.beneficio p{color:var(--suave);font-size:15.5px}
+figure.captura{margin:26px 0 6px;background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:10px;box-shadow:var(--sombra)}
+figure.captura img{border-radius:10px;width:100%}
+figcaption{font-size:13.5px;color:var(--suave);text-align:center;padding:10px 6px 4px}
+/* passos */
+.passos{display:grid;gap:14px;margin-top:24px;counter-reset:passo}
+.passo{background:var(--verde-800);color:#eaf4f0;border-radius:var(--raio);padding:22px 22px 22px 78px;position:relative}
+.passo::before{counter-increment:passo;content:counter(passo);position:absolute;left:20px;top:20px;width:42px;height:42px;border-radius:50%;background:linear-gradient(180deg,var(--dourado-2),var(--dourado));color:#3a2a05;font-size:20px;font-weight:900;display:flex;align-items:center;justify-content:center}
+.passo h3{font-size:18px;margin-bottom:4px;color:#fff}
+.passo p{color:#bcd6cc;font-size:15.5px}
+/* para quem */
+.paraquem .colunas{display:grid;gap:14px;margin-top:22px}
+.paraquem .coluna{background:var(--papel);border:1px solid var(--linha);border-radius:var(--raio);padding:22px}
+.paraquem h3{font-size:17px;margin-bottom:12px}
+.paraquem ul{list-style:none;display:grid;gap:10px;font-size:15.5px}
+.paraquem .sim li{padding-left:28px;position:relative}
+.paraquem .sim li::before{content:"✓";position:absolute;left:0;color:var(--verde);font-weight:900}
+.paraquem .nao li{padding-left:28px;position:relative;color:var(--suave)}
+.paraquem .nao li::before{content:"—";position:absolute;left:2px;color:#b3402f;font-weight:900}
+@media(min-width:640px){.paraquem .colunas{grid-template-columns:1fr 1fr}}
+/* oferta */
+.oferta{background:radial-gradient(120% 100% at 50% 0%,#0d5a4f,var(--verde-900));color:#f2f7f4;text-align:center}
+.oferta h2{color:#fff}
+.oferta .sub{color:#bcd6cc}
+.cartao-oferta{max-width:470px;margin:28px auto 0;background:var(--papel);color:var(--texto);border-radius:22px;padding:30px 24px;box-shadow:0 30px 70px rgba(0,0,0,.4);border-top:6px solid var(--dourado)}
+.cartao-oferta .de{color:var(--suave);font-size:16px}
+.cartao-oferta .de s{font-weight:700}
+.cartao-oferta .por{font-size:56px;font-weight:900;letter-spacing:-.03em;color:var(--verde-800);line-height:1.05}
+.cartao-oferta .por span{font-size:24px;vertical-align:top}
+.cartao-oferta .condicoes{color:var(--suave);font-size:15px;margin:8px 0 20px}
+.cartao-oferta ul{list-style:none;text-align:left;display:grid;gap:10px;margin:0 auto 24px;max-width:360px;font-size:15.5px}
+.cartao-oferta li{padding-left:28px;position:relative}
+.cartao-oferta li::before{content:"✓";position:absolute;left:0;color:var(--verde);font-weight:900}
+.oferta .garantia{max-width:470px;margin:20px auto 0;color:#cfe4dc;font-size:15px}
+/* faq */
+.faq details{background:var(--papel);border:1px solid var(--linha);border-radius:14px;padding:18px 20px;margin-top:12px}
+.faq summary{font-weight:800;font-size:16.5px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--verde);font-size:22px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--suave);margin-top:10px;font-size:15.5px}
+.final{text-align:center;padding-bottom:64px}
+footer{background:var(--verde-900);color:#8fb3a7;text-align:center;font-size:13px;padding:26px 20px 34px}
+/* botão fixo */
+.barra-fixa{position:fixed;left:0;right:0;bottom:0;background:rgba(5,46,42,.96);backdrop-filter:blur(6px);padding:12px 16px calc(12px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:14px;z-index:50;box-shadow:0 -8px 30px rgba(0,0,0,.25)}
+.barra-fixa .preco{color:#cfe4dc;font-size:13px;line-height:1.25;white-space:nowrap}
+.barra-fixa .preco strong{display:block;color:#fff;font-size:20px}
+.barra-fixa .btn{flex:1;padding:15px 14px;font-size:17px}
+@media(min-width:760px){.barra-fixa{display:none}body{padding-bottom:0}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="tag">Planilha pronta · Excel e celular</span>
+    <h1>Seu salário some antes do fim do mês? <span class="destaque">Descubra pra onde ele vai.</span></h1>
+    <p class="lead">Você anota entradas e gastos, e a planilha calcula o saldo, mostra gráficos e avisa das contas. Sem criar nada do zero, sem fórmula pra você mexer.</p>
+    <div class="video-box">
+      <video src="video-demonstracao.mp4" poster="video-poster.jpg" controls playsinline preload="metadata"></video>
+    </div>
+    <a class="btn" href="https://pay.kiwify.com.br/OSvcONf">Quero a planilha<small>Acesso imediato após o pagamento</small></a>
+    <p class="preco-linha">De <s>R$ 47</s> por <strong>R$ 27</strong> · pagamento único</p>
+  </div>
+</header>
+
+<section class="dor">
+  <div class="wrap">
+    <span class="eyebrow">Se isso acontece com você</span>
+    <h2>O problema não é só quanto você ganha. É não enxergar pra onde vai.</h2>
+    <div class="cartao">
+      <ul>
+        <li>O salário entra, as contas saem, e no meio do mês o dinheiro já acabou.</li>
+        <li>Você anota num caderno ou na cabeça, mas não sabe quanto gastou com mercado, transporte ou besteira.</li>
+        <li>Conta vence e você só lembra quando já atrasou.</li>
+        <li>Todo mês você promete guardar um pouco, e todo mês sobra nada.</li>
+      </ul>
+      <p class="virada">A planilha resolve a parte chata: ela soma, separa por categoria, avisa e mostra o saldo em tempo real. Você só lança.</p>
+    </div>
+  </div>
+</section>
+
+<section class="beneficios">
+  <div class="wrap">
+    <span class="eyebrow">O que ela faz por você</span>
+    <h2>Você lança. Ela calcula o resto.</h2>
+    <p class="sub">São 12 meses prontos, de janeiro a dezembro, mais o resumo do ano inteiro. As imagens abaixo são da planilha de verdade, preenchida com valores de exemplo pra você ver como ela fica em uso. A sua chega zerada, pronta pra preencher.</p>
+
+    <figure class="captura">
+      <img src="painel-mensal.png" alt="Painel mensal real da planilha preenchida com valores de exemplo: entradas, saídas, reservas, débito, crédito e saldo" loading="lazy">
+      <figcaption>Painel do mês com valores de exemplo: entradas, saídas, reservas e saldo, calculados sozinhos.</figcaption>
+    </figure>
+
+    <div class="lista-beneficios">
+      <div class="beneficio"><span class="icone">✓</span><h3>Saldo sempre atualizado</h3><p>Lançou uma entrada ou um gasto, o saldo do mês muda na hora. E o saldo passa pro mês seguinte automaticamente.</p></div>
+      <div class="beneficio"><span class="icone">✓</span><h3>Alerta de contas vencendo</h3><p>A planilha avisa das contas a vencer e mostra quanto já foi pago e quanto falta no mês.</p></div>
+      <div class="beneficio"><span class="icone">✓</span><h3>Gastos por categoria</h3><p>Mercado, restaurante, transporte, lazer: você vê em porcentagem onde o dinheiro está indo.</p></div>
+      <div class="beneficio"><span class="icone">✓</span><h3>Metas de reserva</h3><p>Reserva de emergência, carro ou outra meta: configure uma vez e acompanhe o progresso mês a mês.</p></div>
+      <div class="beneficio"><span class="icone">✓</span><h3>Resumo do ano com gráficos</h3><p>Entradas contra saídas, saldo final por mês e contas planejado contra pago, tudo em gráfico.</p></div>
+    </div>
+
+    <figure class="captura">
+      <img src="alertas-e-lancamentos.png" alt="Área real de alertas e tabelas de lançamento da planilha, preenchida com valores de exemplo" loading="lazy">
+      <figcaption>Alertas e tabelas de lançamento com valores de exemplo: você só preenche as células amarelas.</figcaption>
+    </figure>
+
+    <figure class="captura">
+      <img src="resumo-anual.png" alt="Resumo anual real da planilha com metas e resumo mensal, com valores de exemplo" loading="lazy">
+      <figcaption>Resumo Anual com valores de exemplo: metas, entradas, saídas e restante de cada mês numa tela só.</figcaption>
+    </figure>
+
+    <figure class="captura">
+      <img src="graficos-resumo.png" alt="Gráficos reais do resumo anual da planilha, gerados a partir dos valores de exemplo" loading="lazy">
+      <figcaption>Gráficos do ano gerados dos valores de exemplo. Os seus se preenchem conforme você lança os meses.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="eyebrow">Como funciona</span>
+    <h2>Começa em 3 passos, sem saber Excel.</h2>
+    <div class="passos">
+      <div class="passo"><h3>Receba e abra</h3><p>Depois do pagamento, o acesso é imediato. Abra no Excel do computador, no Excel Online ou no aplicativo do celular.</p></div>
+      <div class="passo"><h3>Lance nas células amarelas</h3><p>Entradas, gastos, contas e reservas. As listas de categoria e forma de pagamento já vêm prontas, é só escolher.</p></div>
+      <div class="passo"><h3>Acompanhe o painel</h3><p>Saldo, alertas, metas e gráficos se atualizam sozinhos. No mês seguinte, ela já vem com o saldo anterior.</p></div>
+    </div>
+    <figure class="captura">
+      <img src="capa-da-planilha.png" alt="Aba Capa real da planilha explicando o que ela faz e como começar" loading="lazy">
+      <figcaption>A própria planilha abre com a aba Capa e Instruções completas.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="paraquem" style="padding-top:0">
+  <div class="wrap">
+    <span class="eyebrow">Sem enrolação</span>
+    <h2>Pra quem é, e pra quem não é.</h2>
+    <div class="colunas">
+      <div class="coluna sim">
+        <h3>É pra você se…</h3>
+        <ul>
+          <li>Você vive de salário e quer saber pra onde o dinheiro vai.</li>
+          <li>Quer organizar o mês sem montar planilha do zero.</li>
+          <li>Quer enxergar contas, saldo e metas num lugar só.</li>
+        </ul>
+      </div>
+      <div class="coluna nao">
+        <h3>Não é pra você se…</h3>
+        <ul>
+          <li>Você procura promessa de ficar rico rápido. Aqui não tem isso.</li>
+          <li>Você não quer lançar nada. A planilha calcula, mas quem anota é você.</li>
+          <li>Você precisa de controle de empresa. Esta é de finanças pessoais.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="oferta" id="oferta">
+  <div class="wrap">
+    <span class="eyebrow" style="background:rgba(245,208,120,.14);border-color:rgba(245,208,120,.5);color:var(--dourado-2)">Oferta</span>
+    <h2>Organize seu dinheiro mês a mês.</h2>
+    <p class="sub">Um pagamento só, sem mensalidade, e a planilha é sua.</p>
+    <div class="cartao-oferta">
+      <p class="de">De <s>R$ 47</s> por apenas</p>
+      <p class="por"><span>R$</span> 27</p>
+      <p class="condicoes">Pagamento único · acesso imediato</p>
+      <ul>
+        <li>12 meses prontos + Resumo Anual com gráficos</li>
+        <li>Painel mensal com saldo, alertas e metas</li>
+        <li>Saldo que passa pro mês seguinte sozinho</li>
+        <li>Funciona no computador e no celular</li>
+        <li>Aba de instruções passo a passo</li>
+      </ul>
+      <a class="btn" href="https://pay.kiwify.com.br/OSvcONf">Quero a planilha</a>
+      <p class="micro">Pagamento seguro pela Kiwify · Pix, cartão ou boleto</p>
+    </div>
+    <p class="garantia">E se não for pra você, tem garantia de 7 dias: peça o reembolso em até 7 dias após a compra e devolvemos seu dinheiro.</p>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap">
+    <span class="eyebrow">Dúvidas frequentes</span>
+    <h2>Perguntas e respostas</h2>
+    <details><summary>Funciona no celular?</summary><p>Sim. Funciona no Excel do computador, no Excel Online e no aplicativo do Excel no celular. Você lança de onde estiver.</p></details>
+    <details><summary>Preciso saber Excel?</summary><p>Não. A planilha já vem pronta, com fórmulas e gráficos automáticos. Você só preenche as células amarelas e escolhe nas listas que já vêm prontas.</p></details>
+    <details><summary>Como eu recebo?</summary><p>Logo depois do pagamento, você recebe o acesso à área de membros com a planilha pra baixar. É imediato, sem esperar envio.</p></details>
+    <details><summary>É pagamento único mesmo?</summary><p>Sim. São R$ 27 uma única vez, sem mensalidade. A planilha fica sua, com os 12 meses e o resumo do ano.</p></details>
+    <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Se não for pra você, peça o reembolso em até 7 dias após a compra e devolvemos seu dinheiro.</p></details>
+  </div>
+</section>
+
+<section class="final" style="padding-top:0">
+  <div class="wrap">
+    <h2>Quanto sobra do seu salário quando você anota tudo?</h2>
+    <p class="sub" style="margin-bottom:24px">Descubra já neste mês, com a planilha calculando por você.</p>
+    <a class="btn" href="https://pay.kiwify.com.br/OSvcONf" style="max-width:430px;margin:0 auto">Quero a planilha por R$ 27</a>
+    <p class="micro">Pagamento único · acesso imediato · garantia de 7 dias</p>
+  </div>
+</section>
+
+<footer>
+  Planilha de Controle Financeiro Pessoal · Pagamento processado pela Kiwify<br>
+  Este produto é uma ferramenta de organização. Ele não promete ganho de renda.
+</footer>
+
+<div class="barra-fixa">
+  <div class="preco">De R$ 47 por<strong>R$ 27</strong></div>
+  <a class="btn" href="https://pay.kiwify.com.br/OSvcONf">Quero a planilha</a>
+</div>
+
+<script>
+document.querySelectorAll('a[href="https://pay.kiwify.com.br/OSvcONf"]').forEach(function(botao){
+  botao.addEventListener('click', function(){
+    if (typeof fbq === 'function') {
+      fbq('track', 'InitiateCheckout', {value: 27.00, currency: 'BRL', content_name: 'Planilha Controle Financeiro Pessoal'});
+    }
+  });
+});
+</script>
+</body>
+</html>
